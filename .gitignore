@@ -1,0 +1,37 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Java / Maven
+target/
+**/target/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded patient data and private files
+uploads/
+**/uploads/
+# Large output files
+OUTPUT VIDEO.mp4
+
+# Large presentation file
+PROJECT PROPOSAL.pptx.pptx
